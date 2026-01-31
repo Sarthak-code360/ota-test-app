@@ -31,9 +31,7 @@
         "BLUETOOTH_CONNECT",
         "BLUETOOTH_SCAN",
         "ACCESS_FINE_LOCATION",
-        "android.permission.BLUETOOTH",
-        "android.permission.BLUETOOTH_ADMIN",
-        "android.permission.BLUETOOTH_CONNECT"
+        "INTERNET"
       ]
     },
     "plugins": [
@@ -43,6 +41,14 @@
           "isBackgroundEnabled": false,
           "modes": [],
           "bluetoothAlwaysPermission": "Allow app to use Bluetooth for OTA updates"
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
         }
       ]
     ],
